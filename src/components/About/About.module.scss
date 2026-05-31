@@ -1,0 +1,43 @@
+@import '../../styles/variables';
+
+.about {
+  padding: 100px 2rem;
+  background-color: var(--bg-secondary);
+
+  .container {
+    max-width: 1000px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr 1.5fr;
+    gap: 4rem;
+    align-items: center;
+
+    @media (max-width: $breakpoint-md) {
+      grid-template-columns: 1fr;
+      text-align: center;
+    }
+  }
+
+  .avatarZone {
+    img {
+      width: 100%;
+      max-width: 300px;
+      aspect-ratio: 1;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 4px solid var(--accent);
+    }
+  }
+
+  .textZone {
+    h2 {
+      font-size: 2.5rem;
+      margin-bottom: 1.5rem;
+    }
+    p {
+      font-size: 1.1rem;
+      line-height: 1.7;
+      color: var(--text-secondary);
+    }
+  }
+}

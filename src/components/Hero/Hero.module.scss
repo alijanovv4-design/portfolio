@@ -1,0 +1,44 @@
+.hero {
+  position: relative;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--bg-primary);
+  overflow: hidden;
+
+  .content {
+    position: relative;
+    z-index: 1;
+    text-align: center;
+
+    h1 {
+      font-size: 4rem;
+      font-weight: 800;
+      margin-bottom: 0.5rem;
+      background: linear-gradient(45deg, var(--text-primary), var(--accent));
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    p {
+      font-size: 1.5rem;
+      color: var(--text-secondary);
+      margin-bottom: 2rem;
+    }
+
+    .btn {
+      padding: 0.8rem 2.5rem;
+      background-color: var(--accent);
+      color: white;
+      font-weight: 600;
+      border-radius: 50px;
+      transition: transform 0.2s;
+      display: inline-block;
+
+      &:hover {
+        transform: scale(1.05);
+      }
+    }
+  }
+}

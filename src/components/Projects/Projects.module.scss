@@ -1,0 +1,79 @@
+@import '../../styles/variables';
+
+.projects {
+  padding: 100px 2rem;
+  background-color: var(--bg-secondary);
+
+  h2 {
+    text-align: center;
+    font-size: 2.5rem;
+    margin-bottom: 3rem;
+  }
+
+  .loader {
+    text-align: center;
+    color: var(--text-secondary);
+  }
+
+  .grid {
+    max-width: 1100px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+  }
+
+  .card {
+    background-color: var(--bg-primary);
+    border-radius: 16px;
+    overflow: hidden;
+    border: 1px solid var(--card-border);
+    display: flex;
+    flex-direction: column;
+
+    .cardImg {
+      height: 160px;
+      background: linear-gradient(135deg, #2997ff, #0071e3);
+      opacity: 0.8;
+    }
+
+    .info {
+      padding: 1.5rem;
+      display: flex;
+      flex-direction: column;
+      flex-grow: 1;
+
+      h3 {
+        margin-bottom: 0.5rem;
+      }
+
+      p {
+        color: var(--text-secondary);
+        font-size: 0.95rem;
+        line-height: 1.5;
+        margin-bottom: 1.5rem;
+        flex-grow: 1;
+      }
+
+      .meta {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+
+        .lang {
+          font-size: 0.85rem;
+          background-color: var(--card-border);
+          padding: 0.3rem 0.8rem;
+          border-radius: 20px;
+          font-weight: 500;
+        }
+
+        a {
+          color: var(--accent);
+          font-weight: 600;
+          font-size: 0.9rem;
+        }
+      }
+    }
+  }
+}
